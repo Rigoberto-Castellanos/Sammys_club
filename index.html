@@ -11,7 +11,7 @@
   <style>
     /* White, Blue, and Gold Color Palette */
     :root {
-      --primary-blue: #09172e; 
+      --primary-blue: #0f2862; 
       --accent-gold: #f5b041;  
       --bg-white: #ffffff;
       --bg-light: #f8fafc;
@@ -43,17 +43,15 @@
 
     /* 1. Hero Banner */
     .hero {
-      background-color: var(--primary-blue); 
+      background-color: var(--primary-blue); /* Solid deep navy base */
+      background-image: url('emblem.jpeg'); /* The new navy-background emblem */
+      background-position: center;
+      background-size: contain; 
+      background-repeat: no-repeat;
       text-align: left; 
       padding-top: 2.5rem;
       padding-bottom: 2.5rem;
-      position: relative; 
-      border-bottom: 4px solid var(--accent-gold); 
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2; 
+      border-bottom: 4px solid var(--accent-gold); /* Gold separation line */
     }
 
     /* DETAILED 3D TITLE STYLING */
@@ -75,14 +73,14 @@
       -webkit-text-fill-color: transparent;
       display: inline-block;
       /* 3D block shadow */
-      filter: drop-shadow(3px 3px 0px #040a14) drop-shadow(4px 4px 10px rgba(0,0,0,0.5));
+      filter: drop-shadow(3px 3px 0px #06112a) drop-shadow(4px 4px 10px rgba(0,0,0,0.4));
     }
     
     .hero p { 
       font-size: 1rem; 
       max-width: 600px; 
       margin-bottom: 1rem; 
-      color: #e2e8f0; 
+      color: #e2e8f0; /* Light text for readability on navy */
       font-weight: 700;
     }
 
@@ -94,7 +92,7 @@
       margin-top: 0.75rem;
     }
     .hero-nav a {
-      color: var(--accent-gold); 
+      color: var(--accent-gold); /* Gold navigation links */
       text-decoration: none;
       font-weight: 800;
       font-size: 0.85rem;
@@ -358,7 +356,10 @@
     <div class="contact-container">
       <h2>Ready to Lace Up?</h2>
       <p style="color: #e2e8f0; margin-bottom: 0.75rem;">Reach out below to connect with the pack.</p>
-      <form action="#" method="POST">
+      <form id="join-form" action="https://formsubmit.co/castellrca@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New Sammy's Club Interest">
+        <input type="hidden" name="_captcha" value="true">
+
         <label for="name" style="color: white; font-size: 0.75rem;">Name</label>
         <input type="text" id="name" name="name" required placeholder="Your name">
         
