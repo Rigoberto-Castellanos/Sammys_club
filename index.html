@@ -246,6 +246,42 @@
       transform-origin: center center;
     }
 
+    /* 4-Photo Rotating Avatar for Jorge */
+    .avatar-crossfade {
+      position: relative;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 3px solid var(--accent-gold);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+      background: #000;
+      flex-shrink: 0;
+    }
+    .avatar-crossfade img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      opacity: 0;
+      animation: rotateFour 16s infinite ease-in-out;
+    }
+    .avatar-crossfade img:nth-child(1) { animation-delay: 0s; }
+    .avatar-crossfade img:nth-child(2) { animation-delay: 4s; }
+    .avatar-crossfade img:nth-child(3) { animation-delay: 8s; }
+    .avatar-crossfade img:nth-child(4) { animation-delay: 12s; }
+
+    @keyframes rotateFour {
+      0%   { opacity: 0; }
+      5%   { opacity: 1; }
+      25%  { opacity: 1; }
+      30%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
     .roster-info h3 { color: var(--primary-blue); font-size: 1.25rem; margin-bottom: 0.1rem; font-weight: 700; }
     .roster-info .role { 
       color: var(--accent-gold); 
@@ -349,6 +385,22 @@
         </p>
       </div>
     </div>
+
+    <div class="roster-card">
+      <div class="avatar-crossfade">
+        <img src="jorge_1.jpeg" alt="Jorge Montenegro photo 1">
+        <img src="jorge_2.jpeg" alt="Jorge Montenegro photo 2">
+        <img src="jorge_3.jpeg" alt="Jorge Montenegro photo 3">
+        <img src="jorge_4.jpeg" alt="Jorge Montenegro photo 4">
+      </div>
+      <div class="roster-info">
+        <h3>Jorge Montenegro</h3>
+        <div class="role">AKA "Burp-Burp" &bull; Monroe XC/T&amp;F &amp; Cal Poly Humboldt</div>
+        <p>
+          Also known as "Burp-Burp"—a nickname given by his college teammates and coaches—Jorge led the Monroe XC/T&amp;F team to many victories while training side-by-side with Coach Samano. Before all the glory, he started running in 8th grade by himself during COVID and joined the Monroe team in 9th grade. Entering 10th grade, he found his passion in the sport out of a sense of responsibility to pull his own weight and carry the team after all the top 7 runners graduated the previous year. Coach Samano saw Jorge's hard work and consistency, pushing him to be the best version of himself in school and in sport with the goal of running for a university. Along the way, Jorge earned two XC City and League team titles, won City individually in 2023, and won League individually in 2024. On the track, he captured two 4x800 relay titles and two individual 3200 titles, and qualified for the Arcadia Winter State Track Championships his senior year in the 1500 and 4x800—setting the school record in the 4x800 at 8:23.56. Jorge went on to study Kinesiology: Physical Education Teaching at Cal Poly Humboldt, where he qualified for the Boston Marathon with a 2:52 personal best. His current goal is to earn his master's degree from Humboldt and return to Monroe to push other kids toward college just like Coach Samano did for so many others.
+        </p>
+      </div>
+    </div>
   </div>
 
   <!-- 5. CONTACT FORM -->
@@ -359,6 +411,7 @@
       <form id="join-form" action="https://formsubmit.co/castellrca@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="New Sammy's Club Interest">
         <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_next" value="https://rigoberto-castellanos.github.io/Sammys_club/thanks.html">
 
         <label for="name" style="color: white; font-size: 0.75rem;">Name</label>
         <input type="text" id="name" name="name" required placeholder="Your name">
