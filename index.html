@@ -246,29 +246,39 @@
       transform-origin: center center;
     }
 
-    /* 4-Photo Rotating Avatar for Jorge */
+    /* 3-Photo Rotating Avatar for Jorge */
+    .avatar-crossfade {
+      position: relative;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      border: 3px solid var(--accent-gold);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      overflow: hidden;
+      background: #000;
+      flex-shrink: 0;
+    }
     .avatar-crossfade img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0;
-  animation: rotateThree 12s infinite ease-in-out;
-}
-.avatar-crossfade img:nth-child(1) { animation-delay: 0s; }
-.avatar-crossfade img:nth-child(2) { animation-delay: 4s; }
-.avatar-crossfade img:nth-child(3) { animation-delay: 8s; }
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      animation: rotateThree 12s infinite ease-in-out;
+    }
+    .avatar-crossfade img:nth-child(1) { animation-delay: 0s; }
+    .avatar-crossfade img:nth-child(2) { animation-delay: 4s; }
+    .avatar-crossfade img:nth-child(3) { animation-delay: 8s; }
 
-@keyframes rotateThree {
-  0%   { opacity: 0; }
-  6%   { opacity: 1; }
-  33%  { opacity: 1; }
-  39%  { opacity: 0; }
-  100% { opacity: 0; }
-}
-
+    @keyframes rotateThree {
+      0%   { opacity: 0; }
+      6%   { opacity: 1; }
+      33%  { opacity: 1; }
+      39%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
 
     .roster-info h3 { color: var(--primary-blue); font-size: 1.25rem; margin-bottom: 0.1rem; font-weight: 700; }
     .roster-info .role { 
@@ -383,7 +393,7 @@
       </div>
       <div class="roster-info">
         <h3>Jorge Montenegro</h3>
-        <div class="role">co-founder</div>
+        <div class="role">Team Member</div>
         <p>
           Also Known As Burp-Burp, a nickname given by his college teammates and coaches, led the Monroe XC/T&F team to many victories in his time while training side-by-side with Coach Samano. Before all the glory Jorge started running in 8th grade by himself during Covid and later started running with the Monroe team in 9th grade. Entering 10th grade he found passion in the sport because he felt a sense of responsibility to pull his own weight and carry the team after all the top 7 runners graduated the previous year. Coach Samano saw that Jorge worked hard and was very consistent with his training. He pushed Jorge to be the best version of himself in school and in sport with the goal of getting him to run for a University. Along the way Jorge was awarded several titles in running. He led the team to win two XC City and League titles as well as individually winning City in 2023 and individually winning league in 2024. In track he won two relay titles in the 4x800 and two individual titles 3200 as well as Qualified for the Arcadia Winter State Track Championships his Senior year in the 1500 and 4x800 where he set the School record for the 4x800 with a time of 8:23.56. Jorge went on to study at Cal Poly Humboldt majoring in Kinesiology: Physical Education Teaching. As a collegiate runner, Jorge qualified for the Boston Marathon with a personal best of 2:52. Jorge's current goal is to graduate from Humboldt with his masters degree and go back to Monroe to help push other kids to go to college just like Coach Samano did for many others.
         </p>
